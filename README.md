@@ -19,7 +19,7 @@
 const jayesh = {
   location: "Bengaluru, India 🇮🇳",
   code: ["TypeScript", "JavaScript", "Python", "HTML/CSS"],
-  interests: ["Full-Stack Web", "Machine Learning", "Open Source"],
+  interests: ["Full-Stack Web", "AI Native", "Open Source"],
   openSource: "Contributor @ TeamShiksha/openlogo",
   currentlyBuilding: "Cool web & AI tools 🚀",
   portfolio: "https://jayeshsuntha.vercel.app/"
