@@ -1,6 +1,6 @@
 ## Hi, I'm Jayesh Suntha! 👋
 
-*Full Stack AI-Native Engineer (Ex-LTM (LTIMindtree) · B.Tech CS '25) 🚀*  
+*Full Stack AI-Native Engineer (Ex SWE at LTM (LTIMindtree) · B.Tech CS '25) 🚀*  
 *Claude Certified Developer · Building React, Node, PostgreSQL & AI-Native Products 💻*
 
 [![Portfolio](https://img.shields.io/badge/infit007-0969DA?style=flat-square)](https://jayeshsuntha.vercel.app/)
