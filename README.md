@@ -1,26 +1,43 @@
-<!-- Typing Header -->
-<div align="center">
-  <a href="https://jayeshsuntha.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey+%F0%9F%91%8B%2C+I'm+Jayesh+Suntha;Full-Stack+Developer+%26+ML+Enthusiast;Building+cool+things+with+TS%2C+JS+%26+Python" alt="Typing SVG" />
-  </a>
-</div>
+## Hi, I'm Jayesh Suntha! 👋
 
-<p align="center">
-  <a href="https://jayeshsuntha.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/jayesh-suntha-827481221/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=infit007&label=Profile%20Views&color=58a6ff&style=for-the-badge" alt="Profile Views" />
-</p>
+*Full Stack AI-Native Engineer (Ex-LTIMindtree · B.Tech CS '25) 🚀*  
+*Claude Certified Developer · Building React, Node, PostgreSQL & AI-Native Products 💻*
 
----
+[![Portfolio](https://img.shields.io/badge/infit007-0969DA?style=flat-square)](https://jayeshsuntha.vercel.app/)
+![GitHub followers](https://img.shields.io/github/followers/infit007?label=Follow&style=social)
+[![Gmail](https://img.shields.io/badge/wjsuntha%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:wjsuntha@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jayesh-suntha-827481221/)
+[![X](https://img.shields.io/badge/@jayeshn8n-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/jayeshn8n)
+![Profile Views](https://komarev.com/ghpvc/?username=infit007&style=flat-square&color=0969da)
 
-### ⚡ About Me
+#### ⚡ A little more about me...
 
 ```ts
-const jayesh = {
-  location: "Bengaluru, India 🇮🇳",
-  code: ["TypeScript", "JavaScript", "Python", "HTML/CSS"],
-  interests: ["Full-Stack Web", "AI Native", "Open Source"],
-  openSource: "Contributor @ TeamShiksha/openlogo",
-  currentlyBuilding: "Cool web & AI tools 🚀",
-  portfolio: "https://jayeshsuntha.vercel.app/"
+interface Engineer {
+  name: string;
+  role: string;
+  pronouns: [string, string];
+  experience: string[];
+  code: string[];
+  stack: string[];
+  aiAndInfra: string[];
+  expertise: string[];
+  openSource: string[];
+  credentials: string[];
+  focus: string;
+}
+
+const jayesh: Engineer = {
+  name:        "Jayesh Suntha",
+  role:        "Full Stack AI-Native Engineer",
+  pronouns:    ["he", "him"],
+  experience:  ["Software Engineer @ LTIMindtree", "Web Dev & Trainer @ Slog Solutions"],
+  code:        ["TypeScript", "JavaScript", "SQL", "HTML", "CSS"],
+  stack:       ["React.js", "Next.js", "Node.js", "Express", "PostgreSQL", "Prisma", "Supabase", "Socket.io"],
+  aiAndInfra:  ["Claude", "OpenCode", "AWS", "Google Cloud", "Mapbox", "Vitest", "PGlite", "pnpm"],
+  expertise:   ["Full-Stack Products", "REST & Realtime APIs", "Offline-First PWAs", "AI-Native Workflows"],
+  openSource:  ["TeamShiksha/cricket-monster (PR #75)", "TeamShiksha/openlogo (PR #1111, #1096)"],
+  credentials: ["Claude Certified Developer – Foundations", "12 Google Cloud Badges", "Top 11 NASA Space Apps"],
+  focus:       "Shipping typed, tested full-stack systems where AI is wired into how I scope, build & ship",
 };
+```
